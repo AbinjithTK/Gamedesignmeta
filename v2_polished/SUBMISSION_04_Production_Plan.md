@@ -122,6 +122,29 @@ Build:
 
 **Key technical risk:** Persistent 50-player servers running 24/7 with world state. Mitigation: Start with 20 players in soft launch. Scale to 50 only after server architecture proven stable.
 
+**Server Economics:**
+
+| Scale | Monthly Cost (estimated) | Revenue Needed |
+|-------|:---:|---|
+| 10 servers (soft launch, 500 players) | $2,000–3,000/mo | Covered by pre-launch investment |
+| 100 servers (global launch, 5,000 players) | $15,000–25,000/mo | Requires ~$1 ARPDAU across player base |
+| 1,000 servers (success scenario, 50,000 players) | $100,000–150,000/mo | Sustainable at $0.50+ ARPDAU with cosmetic shop |
+
+Funding strategy: Seed investment covers first 6 months of servers. Cosmetic shop revenue sustains infrastructure from month 4+ (soft launch monetization data validates model before scaling).
+
+**Population Management:**
+- Servers dynamically merge when active players drop below 20 (7-day rolling count)
+- Merged servers combine maps — shelters relocate to open plots, resources preserved
+- "Dormant" servers (below 10 players) enter "Archive" mode — world state frozen, players invited to join active server
+- Bot NPCs (non-threatening trader robots) populate quiet servers to prevent "empty world" feeling
+
+**Anti-Cheat Strategy:**
+- Server-authoritative architecture: all timers, resources, and combat resolved server-side (client can't spoof)
+- Battery, incubation, and raid timers verified against server clock (not device clock)
+- Anomaly detection: flagging impossible resource acquisition rates, impossible movement speeds
+- Device fingerprinting + phone verification to prevent multi-accounting
+- Automated ban review with appeal system (7-day response)
+
 ---
 
 ### 4. Testing Approach — How We Validate

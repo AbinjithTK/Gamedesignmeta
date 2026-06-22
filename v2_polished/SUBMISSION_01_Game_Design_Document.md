@@ -18,7 +18,9 @@ But here is the question the game never stops asking — the last civilization c
 **Perspective:** Isometric (bird's-eye view)  
 **Players:** 50 per persistent server  
 **Sessions:** 10–20 minutes (mobile-optimized)  
-**Audience:** 13+
+**Audience:** 13+  
+**Day/Night Cycle:** 1 in-game day = 20 real minutes (day: 12 min, night: 8 min)  
+**Monetization:** Cosmetic-only (skins, shelter themes, creature colors, emotes)
 
 ---
 
@@ -31,7 +33,7 @@ Players who love:
 - Taming and growing creatures (ARK, Pokémon)
 - Watching their work accumulate over days and weeks (Stardew Valley, Factorio)
 
-They play on the bus, during lunch, before bed. They think about the game between sessions. They check notifications wondering: did something happen to my shelter overnight?
+They play on the bus, during lunch, before bed. They think about the game between sessions. They check notifications wondering: did something happen to my shelter overnight? what my friend done when i am away ,will the incubation completed what creature might be it , is my upgrade finished 
 
 ---
 
@@ -58,6 +60,103 @@ Battery full → Venture out → Battery drains → Risk increases → Do I push
 
 ---
 
+### The Numbers (Balance At A Glance)
+
+**Battery:**
+- Full charge = 100 units. Passive drain: 1 unit/min. Sprint: 3/min. Mine: 2/min. Scan: 1.5/min. Combat: 4/min.
+- A full battery gives ~15 minutes of active exploration (mixed actions), creating natural mobile sessions.
+- Recharge: Solar panel in shelter = 5 units/min (daytime only). Charging station = 8/min. Battery pack = instant +30 units.
+
+**Resources (time to gather):**
+
+| Resource | Time Per Unit | Where | Needed For |
+|----------|:---:|---|---|
+| Iron Scrap | 3 sec | Surface, everywhere | Walls, tools, turrets |
+| Copper Wire | 5 sec | Inside ruins | Electronics, cameras |
+| Silicon | 4 sec | Glass plains surface | Solar panels, glass |
+| Cobalt | 8 sec | Caves (creatures nearby) | Batteries, power |
+| Crystal | 12 sec | Deep caves (Stalkers) | Advanced tech, shields |
+| Titanium | 10 sec | Military ruins (wolves) | Armor, heavy defense |
+| Uranium | 20 sec | Radiation zones (+battery drain) | Nuclear power, endgame |
+
+**Key recipes:**
+
+| Item | Cost | Build Time |
+|------|------|:---:|
+| Wood Wall | 10 Iron + 5 Polymer | 10 sec |
+| Iron Wall | 20 Iron | 30 sec |
+| Crystal Wall | 15 Crystal + 10 Titanium | 60 sec |
+| Camera | 5 Copper + 3 Silicon | 20 sec |
+| EMP Turret | 20 Iron + 10 Copper + 5 Crystal | 45 sec |
+| Incubator | 10 Iron + 5 Copper + 3 Silicon | 30 sec |
+| Battery Pack (consumable) | 3 Cobalt + 2 Copper | 15 sec |
+| Scanner | 5 Copper + 3 Silicon | 15 sec |
+
+**Raiding timers (how long to break through):**
+
+| Wall Type | Break Time (with basic tools) | Break Time (with advanced tools) |
+|-----------|:---:|:---:|
+| Wood | 30 min | 15 min |
+| Iron | 2 hours | 45 min |
+| Crystal | 6 hours | 2 hours |
+| Quantum (endgame) | 24 hours | 8 hours |
+
+---
+
+### Player Protection Systems
+
+**New Player Shield:** First 72 hours on a server, your shelter CANNOT be raided. Visible as a blue shimmer around your base. Gives time to build defenses and find allies.
+
+**Offline Protection:** When you log off, a 4-hour raid shield activates automatically. After 4 hours, your shelter defenses are the only protection. This prevents "raid while they sleep" griefing during normal offline periods.
+
+**Anti-Snowball:** Resource nodes near spawn are abundant but low-tier. Veteran players have no reason to camp newbie areas — the resources there are worthless to them. Progression naturally moves players outward.
+
+**Server Population Management:** If a server drops below 20 active players (7-day rolling), it merges with another low-pop server. Shelters teleport to open plots on the merged map. No progress lost.
+
+**Anti-Multi-Accounting:** One shelter per device fingerprint. Accounts must verify with phone number. Flagged duplicates get merged or banned.
+
+---
+
+### Communication System
+
+**How players talk to each other:**
+
+| Method | Range | Use Case |
+|--------|-------|----------|
+| **Emotes** (8 preset gestures) | Visible to anyone looking at you | Quick expression: wave, thank, point, danger, help, trade, follow, celebrate |
+| **Pings** (tap the map) | Visible to allies within 200m | "Come here," "Danger here," "Resource here" |
+| **Text chat** (opt-in) | Server-wide (with mute/block) | Coordination, trading, social |
+| **Proximity indicators** | 50m radius | See nearby player names + emote bubbles |
+| **Trade UI** | Direct (tap another player) | Safe resource exchange, both confirm |
+| **Compound chat** | Alliance members only | Private group coordination |
+| **Bulletin board** (at trade hubs) | Server-wide, persistent | "Wanted" notices, job postings, alliance recruitment |
+
+**Moderation:** Automated profanity filter. Player-driven mute/block. Report system with 24hr review. Repeated offenders lose chat access (can still play, just silently).
+
+---
+
+### Restoration Meter — How It Works
+
+**What contributes:**
+
+| Action | Restoration Points |
+|--------|:---:|
+| Plant a tree/plant in the world | +1 |
+| Clean 1 tile of toxic soil (Purifier machine) | +2 |
+| Release a tamed creature into the wild | +5 |
+| Complete a server-wide cooperative mission | +10 (to all contributors) |
+| Contribute Human DNA fragment to the Vault | +20 |
+| Operate an Atmosphere Scrubber for 24 hours | +3 |
+
+**Total needed for full restoration:** 10,000 points (server-wide collective)  
+**Estimated time to complete:** 6–10 weeks with 50 active players  
+
+**Can it be undone?** No. Restoration progress is permanent and one-directional. Raiding does NOT reduce it. This prevents griefing the collective goal.
+
+**The Vote:** When restoration hits 100%, a 48-hour voting window opens. All players who contributed 50+ points can vote. Simple majority (51%) decides. Both outcomes trigger unique endgame content.
+
+---
+
 ### What You Do (The Five Pillars)
 
 **1. SURVIVE**
@@ -65,7 +164,7 @@ Your battery drains every minute. Sprint, mine, scan, fight — everything costs
 
 **2. BUILD**
 Your shelter is your life. Build it anywhere on the open-world isometric map. Walls, turrets, cameras, creature pens, solar panels — all upgradeable. When you log off, your robot sleeps inside. If someone raids while you are away, your defenses hold them off (or don't). Check camera footage next login. See who tried. Plan accordingly.
-
+build portals for fast travals,buil the overall world with the friends roads portals plan and manage the world togather contribute resources togather to build the common infrastructures 
 **3. EXPLORE**
 The world is one continuous map: glass plains on the surface, crystal caves below, radiation zones at the edges, ocean beneath, sky above. Every direction holds resources, ruins with lore, and creatures guarding valuable territory. The further you go from safety, the better the rewards — and the greater the risk of running out of battery before you get home.
 
@@ -73,7 +172,22 @@ The world is one continuous map: glass plains on the surface, crystal caves belo
 Find DNA fragments in the ruins. Put them in your incubator. Wait (real-time: hours to days). Something hatches — you do not know exactly what until it reveals. A mutation? A rare variant? A legendary? The creature becomes yours. Name it. Train it. Use it to guard your shelter, scout ahead, carry resources, or fight. Breed two creatures together. See what their offspring inherits. Modify genes for new abilities. The endgame creature: a human being. The rarest, most complex DNA in the game. Requires the entire server cooperating to reconstruct.
 
 **5. CONNECT**
-Fifty players. One planet. You can trade, form alliances, build compounds, contribute to server-wide restoration projects, hunt the Leviathan together, or go solo and raid everyone. The game creates conditions for GTA-RP-level social drama without scripting any of it: betrayals, rescues, power struggles, heroism, revenge. All player-driven.
+Fifty players. One planet. You can trade, form alliances, build compounds, contribute to server-wide restoration projects, hunt the radiation mutated Leviathan together, or go solo and raid everyone. The game creates conditions for GTA-RP-level social drama without scripting any of it: betrayals, rescues, power struggles, heroism, revenge. All player-driven.
+
+---
+
+### Worst Case Scenario Design
+
+**"What if my shelter gets fully raided while I'm gone for 3 days?"**
+
+Worst case: walls breached, open storage looted. But:
+- Foundation is INDESTRUCTIBLE (you never lose your plot)
+- Vault storage survives (expensive to build, but your most important items stay safe)
+- Creatures bonded to you return to you on login (they flee during raids, come back after)
+- Restoration contributions are permanent (your progress toward the collective goal is never undone)
+- Insurance: a "Recovery Cache" gives you 20 Iron + 10 Copper on login if you were raided to zero — just enough to rebuild basic walls in one session
+
+**The philosophy:** Getting raided hurts. But it never sets you back to zero. It sets you back 2-3 sessions — frustrating but recoverable. The STORY of being raided (and who did it) becomes more valuable than what was lost.
 
 ---
 

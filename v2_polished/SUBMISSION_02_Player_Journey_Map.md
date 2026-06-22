@@ -126,3 +126,53 @@ Every 60 seconds, the emotion shifts. The player never flatlines. The rhythm is:
 | Decisions matter | Three meaningful choices in 15 minutes |
 | No tutorial text | Everything learned by doing |
 | Always something next | Session ends with 3+ goals pulling them back |
+
+---
+
+### Safety Nets (Preventing First-Session Frustration)
+
+| Risk | Protection |
+|------|-----------|
+| Battery dies before finding shelter | Emergency reserve: battery never drops below 5% in first session. Infinite time to place foundation. |
+| Glow Roaches kill a new player | Roaches only drain 1% battery per contact in starter zone (reduced from 2%). Flashlight auto-equipped. |
+| Another player attacks a brand-new robot | 72-hour new player shield. Can't be raided or stunned. Visible blue shimmer signals "leave me alone." |
+| Player gets lost | "Home" button always visible. One tap shows path back to shelter. |
+| Nothing to do (spawn in empty area) | Starter zones guaranteed: 3 resource nodes + 1 ruin + 1 DNA fragment within 30m of any spawn point. |
+
+---
+
+### Session 2–5: The Returning Player Experience
+
+**Session 2 (2–4 hours after Session 1):**
+```
+LOG IN → "Your creature is ready! Tap to reveal."
+  ↓
+REVEAL → Glow Beetle hatches! Teal shell, pulsing gently. Cute.
+  ↓
+ASSIGN → Place beetle in shelter as alarm (glows red if intruders approach)
+  ↓
+EXPLORE FURTHER → Battery is full. Go deeper this time. Find a cave entrance.
+  ↓
+DISCOVER → Inside cave: new resource (Cobalt!), new creature (Crystal Stalker — scary!), new lore
+  ↓
+RETURN → Start new incubation (6-hour timer). Upgrade walls to iron. Log off satisfied.
+```
+
+**Session 5 (Day 2–3):**
+```
+LOG IN → Two notifications: "Research complete" + "Player [X] waved at your shelter."
+  ↓
+CHECK → Camera shows a player walked past. Didn't attack. Just looked.
+  ↓
+DECIDE → Find that player today? Trade? Form alliance? Or ignore?
+  ↓
+BUILD → Place turret. Start smelting cobalt for battery packs.
+  ↓
+SOCIAL → See a "Group Mission" on map: "Clear Zone 3 of Rust Wolves — 3/5 players joined."
+  ↓
+JOIN → First cooperative experience. Fight alongside strangers. Share loot after.
+  ↓
+RETURN → Start breeding two beetles. What will the offspring be? Log off with 5 goals active.
+```
+
+**The pattern:** Each return session is richer than the last. Session 1 = solo survival. Session 3 = creatures + deeper exploration. Session 5 = social engagement + group content. Session 10 = politics + alliances + compound building.

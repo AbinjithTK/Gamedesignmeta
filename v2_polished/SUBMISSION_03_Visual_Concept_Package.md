@@ -255,3 +255,47 @@ The visual identity of Resurrection Protocol is built on three pillars:
 3. **Readable at a glance:** Isometric clarity means you always know: what's mine, what's dangerous, what's new, and who's nearby
 
 Everything you see tells you something. Every color means something. And the world gets more beautiful because of YOUR work.
+
+---
+
+### 11. Sound Design Direction
+
+**Principle:** Sound tells you what you cannot see. In isometric view, audio is your peripheral vision.
+
+| Sound | What It Tells You | Emotional Purpose |
+|-------|-------------------|-------------------|
+| Mining: chunky *crack-tink* | "I'm making progress" | Satisfaction loop |
+| Battery warning: ascending beep (slow → fast) | "Time running out" | Tension escalation |
+| Creature nearby: species-specific growl/chittering | "Something's close — what direction?" | Spatial awareness |
+| Another player walking: distant metallic footsteps | "Someone is near — friend or threat?" | Social tension |
+| Shelter alarm: sharp ping (push notification too) | "Someone's at your door" | Urgency, even offline |
+| Incubation reveal: musical rising chime + egg-crack | "IT'S HATCHING!" | Anticipation payoff |
+| Lore scan: somber single piano note + page-turn | "History here" | Emotional weight |
+| Restoration milestone: server-wide gentle bell cascade | "We did something together" | Collective pride |
+| Rescue (charging another player): warm hum building to *ding* | "You saved them" | Gratitude, heroism |
+| Shutdown: descending power-down whine + silence | "You're helpless" | Vulnerability |
+
+**Ambient per zone:**
+- Glass Plains: wind over glass (eerie, hollow, open)
+- Crystal Caves: echoing drips, resonant hums, distant chimes
+- Radiation Zone: crackling static, Geiger-counter ticking
+- Military Ruins: creaking metal, distant thuds, wind through gaps
+- Restored Areas: birdsong, water, rustling leaves (THE REWARD — you HEAR life returning)
+
+**Music:** Minimal. Ambient drones that shift with zone. Never overwhelming. The world's sounds ARE the soundtrack. Music only swells during: Leviathan events, the first creature reveal, and the final restoration vote.
+
+---
+
+### 12. Visual States for Raid Damage
+
+**How shelter damage reads in isometric view:**
+
+| Damage Level | Visual | Player Reads As |
+|:---:|---|---|
+| 0% (intact) | Clean walls, lights on, antenna spinning | "Safe, nobody's been here" |
+| 25% (probed) | Scuff marks on walls, one camera flickering | "Someone tried, didn't get in" |
+| 50% (breached outer) | One wall cracked, debris on ground, smoke wisp | "They got through the first layer" |
+| 75% (serious breach) | Open hole in wall, turret sparking, scattered items | "Major damage — what did they take?" |
+| 100% (fully raided) | Walls standing but empty inside, door forced open, lights off | "They cleaned me out. Time to rebuild." |
+
+Repair is visible too: patches show as slightly different-colored panels (your shelter tells its own war story).
